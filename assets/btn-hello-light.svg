@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 40" width="144" height="40" role="img" aria-label="Say hello">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: halo 2.8s ease-in-out infinite; }
+    @keyframes halo { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 0; transform: scale(1.06, 1.18); } }
+  </style>
+  <rect class="pulse" x="8" y="4" width="128" height="30" rx="14" fill="none" stroke="#9333ea" stroke-width="2"/>
+  <path d="M22 4 H122 A14 14 0 0 1 136 18 V22 L139 36 L124 33 H22 A14 14 0 0 1 8 19 V18 A14 14 0 0 1 22 4 Z" fill="#9333ea"/>
+  <path d="M28 13 H42 V22 H34 L29 26 V13 Z" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+  <text class="lbl" x="50" y="24" font-size="14" font-weight="700" fill="#ffffff">Say hello</text>
+</svg>

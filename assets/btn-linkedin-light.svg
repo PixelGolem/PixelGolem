@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 38" width="132" height="38" role="img" aria-label="LinkedIn">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .arr { transform-box: fill-box; transform-origin: center; animation: nudge 2.4s ease-in-out infinite; animation-delay: 0.4s; }
+    @keyframes nudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2px, -2px); } }
+  </style>
+  <rect x="0.75" y="0.75" width="130.5" height="36.5" rx="12" fill="#fcf8fe" stroke="#e5d5ee" stroke-width="1.5"/>
+  <text class="lbl" x="24" y="24" font-size="14" font-weight="600" fill="#644f73">LinkedIn</text>
+  <g class="arr">
+    <path d="M96 22 L104 14 M98 14 H104 V20" stroke="#9333ea" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
